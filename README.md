@@ -6,7 +6,6 @@ First-gen student building toward machine learning engineering. Started in conte
 ---
 
 ## 🔭 Currently
-- **Break Through Tech AI Studio × Anote AI:** building an agentic evaluation pipeline that tests whether an Evaluator-Optimizer retry loop beats zero-shot and extra-sampling baselines on MBPP and HumanEval (pass@1). Results landing Dec 2026
 - **Break Through Tech AI Fellow** (Cornell University, 2026-2027)
 - **Event Manager**, Google Developer Group on Campus
 - **Member**, Bulldog Student Investment Fund
@@ -51,16 +50,17 @@ First-gen student building toward machine learning engineering. Started in conte
 ---
 
 ## 🚀 Projects
+- [Anote AI Studio: Evaluating AI Coding Assistants](https://github.com/Break-Through-Tech/Anote-1A-building-high-quality-datasets-and-evaluation-frameworks-for-ai-coding-assistants) · Break Through Tech AI Studio team project with Anote AI. Our team found that a reflect-and-fix retry raised hidden-test pass@1 from 77% to 85.3% on 100 tasks. The gain over simply asking again was not statistically significant.
 - [VibeFinder 2.0](https://github.com/nebabtew/vibefinder-rag) · RAG music recommender with hallucination guardrail (CodePath AI110 Honors)
-- [MirrorMetrics](https://github.com/nebabtew/mirrormetrics) · Competitor TikTok audience intelligence with Gemini via their Comment section
-- [Insurance Claim Predictor](https://github.com/nebabtew/Insurance-claim-predictor) · 5-model regression comparison
-- [Campus RideShare](https://github.com/nebabtew/Rideshareplatform) · 3rd place, ACM x CCE Hackathon
+- [MirrorMetrics](https://github.com/nebabtew/mirrormetrics) · Competitor TikTok audience intelligence with Gemini via their comment section
+- [Insurance Claim Predictor](https://github.com/nebabtew/insurance-claim-predictor) · 5-model regression comparison
+- [Campus RideShare](https://github.com/nebabtew/campus-rideshare-platform) · 3rd place, ACM x CCE Hackathon
 
 ---
 
 ## 🤝 Leadership and Community
 - Branding & Guest Lead, TruHacks 2026 (48hr hackathon, 70+ participants)
-- Former Vice president, Community of College Entrepreneurs
+- Former Vice President, Community of College Entrepreneurs
 - CodePath TIP102 + AI110
 - NSBE · ColorStack · ACM · GDG
 
